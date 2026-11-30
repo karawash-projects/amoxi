@@ -95,7 +95,7 @@
     }
   },
   "devDependencies": {
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.20.7"
   },
   "publishConfig": {
     "access": "public"
